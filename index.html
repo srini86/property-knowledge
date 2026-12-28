@@ -2,8 +2,8 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Auckland rental area scorecard</title>
 <style>
-:root{--cds-border:#c9b48c;--cds-chart-grid:#e6d6b4;--cds-font-size-body:15px;--cds-font-size-caption:13px;--cds-font-size-heading:20px;--cds-font-size-title:32px;--cds-font-weight-medium:700;--cds-gap-lg:28px;--cds-gap-md:16px;--cds-gap-sm:10px;--cds-gap-xs:6px;--cds-pad-lg:20px;--cds-pad-md:12px;--cds-radius:14px;--cds-shadow-popover:0 4px 16px rgba(0,0,0,.18);--cds-surface-popover:#fff;--cds-text-secondary:#2b2350;--color-bad:#d62839;--color-bg:#f6ecd6;--color-border-line:#e6dcf5;--color-fg:#2b2350;--color-fg-muted:#6b6390;--color-panel:#fff;--font-anthropic-sans:ui-rounded,"SF Pro Rounded","Nunito","Segoe UI",system-ui,sans-serif;--font-anthropic-serif:ui-rounded,"SF Pro Rounded","Nunito","Segoe UI",system-ui,sans-serif;color-scheme:light}
-body{margin:0;padding:14px;background:#f6ecd6;color:#4a3426;font-family:var(--font-anthropic-sans);font-size:15px}
+:root{--cds-border:#d9dce3;--cds-chart-grid:#e8eaef;--cds-font-size-body:15px;--cds-font-size-caption:13px;--cds-font-size-heading:20px;--cds-font-size-title:32px;--cds-font-weight-medium:700;--cds-gap-lg:28px;--cds-gap-md:16px;--cds-gap-sm:10px;--cds-gap-xs:6px;--cds-pad-lg:20px;--cds-pad-md:12px;--cds-radius:14px;--cds-shadow-popover:0 4px 16px rgba(0,0,0,.18);--cds-surface-popover:#fff;--cds-text-secondary:#2b2350;--color-bad:#d62839;--color-bg:#ffffff;--color-border-line:#e6dcf5;--color-fg:#2b2350;--color-fg-muted:#6b6390;--color-panel:#fff;--font-anthropic-sans:ui-rounded,"SF Pro Rounded","Nunito","Segoe UI",system-ui,sans-serif;--font-anthropic-serif:ui-rounded,"SF Pro Rounded","Nunito","Segoe UI",system-ui,sans-serif;color-scheme:light}
+body{margin:0;padding:14px;background:#ffffff;color:#1f2430;font-family:var(--font-anthropic-sans);font-size:15px}
 button,input,select{font:inherit;color:#2b2350;background:#fff}
 </style>
 <script>// https://d3js.org v7.9.2 Copyright 2010-2026 Mike Bostock
@@ -81,36 +81,31 @@ button,input,select{font:inherit;color:#2b2350;background:#fff}
 .sc-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:6px 16px;margin:4px 0 12px}
 .sc-kv span{display:block;color:var(--color-fg-muted);font-size:11px}
 
-.sc{--ink:#4a3426;--pink:#c4552d;--violet:#8a5a3c;--teal:#5f7f5a;--sun:#e3a72f;--cream:#f6ecd6;--color-bg:#f6ecd6;--color-panel:#fff9ea;--color-fg:#4a3426;--color-fg-muted:#8a7461;--color-border-line:#dcc9a3;--color-bad:#b23a2a;--cds-radius:6px;--cds-font-weight-medium:700;--cds-surface-popover:#fff9ea;--cds-border:#c9b48c;--cds-text-secondary:#4a3426;--cds-chart-grid:#e6d6b4;--font-anthropic-sans:"Courier New","American Typewriter",Courier,monospace;--font-anthropic-serif:"Courier New","American Typewriter",Courier,monospace;font-family:"Courier New","American Typewriter",Courier,monospace;background:var(--cream);padding:18px;border-radius:8px;border:3px double #c4552d}
-.sc h1{font-weight:900;letter-spacing:.02em;text-transform:uppercase;color:#c4552d;text-shadow:3px 3px 0 #e3a72f;display:inline-block}
-.sc h2{font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:1.05em;border-left:10px solid #e3a72f;border-bottom:2px dotted #c9b48c;padding-left:10px}
-.sc .lead{background:#fff9ea;border:2px solid #4a3426;border-radius:6px;padding:12px 16px;box-shadow:4px 4px 0 #e3a72f}
-.sc-tabs{border-bottom:3px solid #4a3426;gap:4px}
-.sc-tabs button{border:2px solid #4a3426;border-bottom:0;border-radius:8px 8px 0 0;background:#ead8b0;color:var(--ink);padding:8px 16px;font-weight:700;font-family:inherit}
-.sc-tabs button:hover{background:#f3e3bd}
-.sc-tabs button[aria-selected="true"]{background:#c4552d;color:#fff9ea}
-.sc-card{border:2px solid #4a3426;border-radius:6px;background:#fff9ea;box-shadow:4px 4px 0 #d9c49b}
-.sc-btn,.sc-chip,.sc-dd .dd-btn{border:2px solid #4a3426;border-radius:999px;background:#fff9ea;color:var(--ink);font-weight:700;font-family:inherit;transition:background .2s}
-.sc-btn:hover,.sc-chip:hover,.sc-dd .dd-btn:hover{background:#f3e3bd}
-.sc-chip[aria-pressed="true"]{background:#e3a72f;color:#4a3426}
-.sc-fchip[aria-pressed="true"]{background:#7a9a6a;color:#fff9ea;border-color:#4a3426}
-.sc-surprise{background:#f2c36b;border-color:#4a3426}
+.sc h1{font-weight:700}
+.sc h2{font-weight:650}
+.sc-tabs{gap:6px}
+.sc-tabs button{border:1px solid #d9dce3;border-radius:8px;background:#fff;color:inherit;padding:7px 14px;font-weight:600}
+.sc-tabs button:hover{background:#f3f4f7}
+.sc-tabs button[aria-selected="true"]{background:#e8ecf4;border-color:#b9c3d8}
+.sc-btn,.sc-chip,.sc-dd .dd-btn{border:1px solid #d9dce3;border-radius:999px;background:#fff;color:inherit;font-weight:500;transition:background .2s}
+.sc-btn:hover,.sc-chip:hover,.sc-dd .dd-btn:hover{background:#f3f4f7}
+.sc-chip[aria-pressed="true"]{background:#e8ecf4;border-color:#9fb0d0;color:#1f2430}
+.sc-fchip[aria-pressed="true"]{background:#e4efe9;border-color:#93bba5;color:#1f2430}
+.sc-surprise{background:#f6f1e3;border-color:#dccfa6;color:#1f2430}
 .sc-toolbar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:flex-start;margin:0 0 10px}
 .sc-filters{display:flex;flex-wrap:wrap;gap:4px 0;align-items:center}
 .sc-filters .sc-fnote{flex-basis:100%;margin:2px 0 0}
-.sc-dd .dd-panel{border:2px solid #4a3426;border-radius:8px;background:#fff9ea;box-shadow:5px 5px 0 #d9c49b}
-.sc-dd .dd-search{border:2px solid #4a3426;border-radius:999px;padding:7px 12px;background:#fff;font-family:inherit}
-.sc input[type=checkbox]{accent-color:#c4552d;width:17px;height:17px;cursor:pointer}
-.sc-tablewrap{border:2px solid #4a3426;border-radius:6px;background:#fff9ea;box-shadow:4px 4px 0 #d9c49b}
-.sc th{background:#ead8b0;color:var(--ink);text-transform:uppercase;font-size:.78em;letter-spacing:.04em}
-.sc tbody tr:nth-child(even) td{background:#fcf3df}
-.sc tbody tr:hover td{background:#f6e4b8}
-.sc tbody tr.picked td{background:#f3cdb4}
-.sc tbody tr.flash td{background:#f2c36b;transition:background .6s}
-.sc td.sc-score{font-weight:800}
+.sc-dd .dd-panel{border:1px solid #d9dce3;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.1)}
+.sc-dd .dd-search{border:1px solid #d9dce3;border-radius:999px;padding:7px 12px}
+.sc input[type=checkbox]{width:16px;height:16px;cursor:pointer}
+.sc-tablewrap{border:1px solid #e3e5ea;border-radius:10px}
+.sc tbody tr:hover td{background:#f7f8fa}
+.sc tbody tr.picked td{background:#eef2f9}
+.sc tbody tr.flash td{background:#f6f1e3;transition:background .6s}
+.sc td.sc-score{font-weight:600}
 .sc td.gl span{display:inline-block;font-size:15px;margin-right:3px;cursor:default}
-.sc td.gl span.off{filter:grayscale(1) sepia(.4);opacity:.28}
-.sc-short{background:#fff9ea;border:2px dashed #c4552d;border-radius:6px;padding:8px 12px}
+.sc td.gl span.off{filter:grayscale(1);opacity:.25}
+.sc-short{border:1px dashed #c9cfdb;border-radius:10px;padding:8px 12px}
 </style>
 <div class="sc">
 <h1>Auckland rental area scorecard</h1>
@@ -269,7 +264,7 @@ function render(){ pending=false; Object.keys(draws).forEach(function(n){ docume
 function sched(){ if(!pending){ pending=true; requestAnimationFrame(render); } }
 function save(){ try{ localStorage.setItem(KEY,JSON.stringify(params)); }catch(e){} }
 window.dash={
-  colors:['#c4552d','#e3a72f','#5f7f5a','#8a5a3c','#4f8a8b','#b5838d','#a3a04a','#6b4f3a'],
+  colors:['#5b7db1','#7aa58a','#c9a45c','#b97a7a','#8a7fb0','#6aa3a8','#a0a4ad','#c58f6b'],
   data:get, calc:function(n,o){ calcs[n]=o; }, draw:function(n,f){ draws[n]=f; },
   params:function(){ return JSON.parse(JSON.stringify(params)); },
   setParams:function(o){ Object.keys(o).forEach(function(k){ params[k]=o[k]; }); save(); sched(); },
@@ -611,7 +606,7 @@ dash.draw('rank', function(tb){
     { var gtd = document.createElement('td'); gtd.className = 'gl';
       FLT.forEach(function(f){ var v = factOf(f.k, r.suburb, D, A); var sp = document.createElement('span'); sp.textContent = EMO[f.k]; sp.className = v === 1 ? 'on' : 'off'; sp.title = f.label.replace(/^\S+\s/, '') + ': ' + (v === 1 ? 'yes' : v === 0 ? 'no' : 'not checked'); gtd.appendChild(sp); });
       tr.appendChild(gtd); }
-    td(fScore(r.total)); tr.lastChild.className = 'sc-score'; tr.lastChild.style.backgroundImage = 'linear-gradient(90deg, rgba(95,127,90,.30) ' + Math.max(0, Math.min(100, r.total)) + '%, transparent ' + Math.max(0, Math.min(100, r.total)) + '%)';
+    td(fScore(r.total)); tr.lastChild.className = 'sc-score'; tr.lastChild.style.backgroundImage = 'linear-gradient(90deg, rgba(110,150,190,.22) ' + Math.max(0, Math.min(100, r.total)) + '%, transparent ' + Math.max(0, Math.min(100, r.total)) + '%)';
     td(prShort(r), 'words');
     var dr = D[r.suburb]; { var dtd = document.createElement('td'); dtd.className = 'words'; if (dr) { dtd.textContent = dr.summary; dtd.setAttribute('data-source', 'developments'); dtd.setAttribute('data-field', 'summary'); dtd.setAttribute('data-where', 'suburb=' + enc(r.suburb)); } else dtd.textContent = '—'; tr.appendChild(dtd); }
     td(fPrice(br.price_aug26)); td(fRent(br.rent_aug26)); td(fYield(br.yield_aug26));
